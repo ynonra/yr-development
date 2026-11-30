@@ -35,6 +35,7 @@ const JSON_LD = {
   name: "ינון רחמים - פיתוח אתרים, אפליקציות ו-AI",
   url: SITE_URL,
   image: `${SITE_URL}/images/yinon.webp`,
+  logo: `${SITE_URL}/icon-512.png`,
   description: SITE_DESCRIPTION,
   address: { "@type": "PostalAddress", addressLocality: "כרמיאל", addressCountry: "IL" },
   areaServed: { "@type": "Country", name: "ישראל" },
