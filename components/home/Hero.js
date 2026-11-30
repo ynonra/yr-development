@@ -126,8 +126,8 @@ const Hero = () => {
         <div className="text-center lg:text-right">
           {/* A calm first line, then the shout in two lines: bigger, brick red, tilted, popping in
               once on load, with a growth chart that draws itself next to "מצליחים". Sizes are fitted
-              so the first line (~8.5em, the widest) never wraps. */}
-          <h1 className="font-display font-extrabold text-[length:calc((100vw-2rem)/8.8)] leading-[1.15] sm:text-[4.2rem] lg:text-[3.6rem] xl:text-[4.25rem]">
+              so the first line (~9.4em in Crispy, the widest) never wraps. */}
+          <h1 className="font-display font-extrabold text-[length:calc((100vw-2rem)/9.7)] leading-[1.15] sm:text-[3.9rem] lg:text-[3.3rem] xl:text-[3.85rem]">
             <span className="block">המטרה שלי פשוטה</span>{" "}
             <span className="inline-block mt-[0.2em] mb-[0.04em] lg:mt-[0.02em] lg:mb-[0.24em] text-[1.18em] leading-[1.05] text-coral-ink -rotate-3 origin-center lg:origin-right animate-shout-in">
               <span className="block">לראות אתכם</span>{" "}
