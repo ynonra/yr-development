@@ -1,8 +1,9 @@
-// Renders the browser and home-screen icons from public/icon.svg (the logo figure on a navy tile):
+// Renders the browser and home-screen icons from public/icon.svg (the logo on a navy tile):
 //   public/favicon.ico           16, 32 and 48px, for browsers that skip the SVG icon
 //   public/apple-touch-icon.png  180px, full-bleed square (iOS rounds the corners itself)
-//   public/icon-192.png, icon-512.png  full-bleed, for site.webmanifest (Android masks them)
+//   public/icon-192.png, icon-512.png  full-bleed, for site.webmanifest
 // Run by hand after changing the icon: node scripts/generate-icons.mjs
+// Then bump the ?v= on the icon links in pages/_document.js and site.webmanifest.
 import fs from "fs";
 import path from "path";
 import sharp from "sharp";
